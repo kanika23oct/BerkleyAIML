@@ -11,9 +11,21 @@
 ## Description
 This project uses survey data to compare customers who accepted the coupon with those who declined it.
 
+## Table of Contents
+
+- [Starting Links](#starting-links)
+- [Executive Summary](#executive-summary)
+- [Results Summary](#results-summary)
+- [Problem Statement and Research Questions](#problem-statement)
+- [Dataset Overview](#dataset-overview)
+- [Coupon Types](#coupon-types)
+- [Data Preparation](#data-preparation)
+- [Findings and Interpretation](#findings-and-interpretation): [Bar](#bar-coupons), [Coffee House](#coffee-house-coupons)
+- [Recommendations and Next Steps](#recommendations-and-next-steps)
+- [Project Deliverables](#project-deliverables)
+
 ## Starting Links
 [**Coupon Analysis Jupyter Notebook**](coupon_acceptance_data_analysis.ipynb) ,  [**Coupon DataSet**](data/coupons.csv), [**Visualizations**](graphs/), [**Requirements**](requirments.txt)
-
 
 ## Executive Summary
 The project aims to examine the dataset of 12684 records to study the behavior of the drivers for coupon acceptance based on driving destination, weather, temperature, time, passenger and location of coupon. The total acceptance rate of the coupon is 56.84%. The coupon types sent to the drivers are coffee House, Restaurants(<20), carry out & Take away coupon types, bar, Restaurants(20-50). The Bar coupon one of the least groups of coupon distribution  with total coupons given out being 2017.  The most coupons are given out for **Coffee House** 3996 . I will use it as the individual investigation. It will give the comparison among one of the least and biggest coupon distribution group
@@ -159,7 +171,7 @@ At 2:00 PM, 54.8% of Coffee House coupons were accepted, the second-highest rate
 - Offer Coffee House coupons to monthly visitors in a small pilot and track how many actually use them.
 - Test offers at 10 AM first. Check passenger and destination groups separately, and collect more rainy and snowy responses before using weather to decide when to send offers.
 
-## Next Steps and Recommendations
+## Recommendations and Next Steps
 
 - Run a small Bar coupon pilot with frequent bar visitors and track actual coupon use. The survey had fewer offers in the group that visited more than 3 times a month.
 - In a small pilot, compare actual coupon use for drivers who meet at least one Bar rule with those who meet none.
@@ -168,3 +180,12 @@ At 2:00 PM, 54.8% of Coffee House coupons were accepted, the second-highest rate
 
 Measure the pilots by how many people actually use the coupons, not just how many say they would accept them.
 
+## Project Deliverables
+
+| Item | What it contains | Link |
+| --- | --- | --- |
+| Notebook | Data cleaning, coupon comparisons, and charts | [Notebook](coupon_acceptance_data_analysis.ipynb) |
+| Dataset | Survey responses used in the analysis | [Coupon data](data/coupons.csv) |
+| Charts | Coupon counts and acceptance comparisons | [Graphs](graphs/) |
+| Report | Bar and Coffee House findings and suggested next steps | [Findings and Interpretation](#findings-and-interpretation), [Recommendations and Next Steps](#recommendations-and-next-steps) |
+| Requirements | Python packages used to run the notebook | [Requirements](requirments.txt) |
