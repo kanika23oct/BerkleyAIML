@@ -162,7 +162,7 @@ At 2:00 PM, 54.8% of Coffee House coupons were accepted, the second-highest rate
 ## Next Steps and Recommendations
 
 - Run a small Bar coupon pilot with frequent bar visitors and track actual coupon use. The survey had fewer offers in the group that visited more than 3 times a month.
-- Compare targeting frequent bar visitors with the Bar rules to see which approach works better.
+- In a small pilot, compare actual coupon use for drivers who meet at least one Bar rule with those who meet none.
 - Test Coffee House offers with monthly visitors at 10 AM and 2 PM, and track actual coupon use.
 - Collect more rainy and snowy weather responses before making decisions based on weather.
 
